@@ -1,7 +1,10 @@
-import MagicButton from "../components/MagicButton";
+import MagicButton from "../../components/MagicButton";
 
 export default function Profile() {
-  return <div>Profile
-    <MagicButton  />
-  </div>;
+  return (
+    <div>
+      Profile
+      <MagicButton />
+    </div>
+  );
 }
