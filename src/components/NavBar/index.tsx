@@ -10,6 +10,7 @@ export default function NavBar() {
         <Link href="/categories">Categories</Link>
         <Link href="/grids">Grids</Link>
         <Link href="/products">Products</Link>
+        <Link href="/courses">Courses</Link>
     </nav>
   )
 }

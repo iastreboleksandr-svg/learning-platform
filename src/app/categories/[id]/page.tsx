@@ -5,7 +5,7 @@ const CategoryPage = async ({
 }) => {
   const { id } = await params;
 
-  return <div>ID{id}</div>;
+  return <div>ID {id}</div>;
 };
 
 export default CategoryPage;
